@@ -1,3 +1,3 @@
-export const downloadMacM = "https://github.com/tommytunes/Sailing-Debrief-Website/releases/download/1.2.11/Sailing.Debrief-1.2.11-arm64.dmg";
-export const downloadMacIntel = "https://github.com/tommytunes/Sailing-Debrief-Website/releases/download/1.2.11/Sailing.Debrief-1.2.11.dmg";
-export const downloadWindows = "https://github.com/tommytunes/Sailing-Debrief-Website/releases/download/1.2.11/Sailing.Debrief.Setup.1.2.11.exe";
+export const downloadMacM = "https://github.com/tommytunes/Sailing-Debrief-Website/releases/download/1.2.12/Sailing.Debrief-1.2.12-arm64.dmg";
+export const downloadMacIntel = "https://github.com/tommytunes/Sailing-Debrief-Website/releases/download/1.2.12/Sailing.Debrief-1.2.12.dmg";
+export const downloadWindows = "https://github.com/tommytunes/Sailing-Debrief-Website/releases/download/1.2.12/Sailing.Debrief.Setup.1.2.12.exe";
